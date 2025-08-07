@@ -1,4 +1,4 @@
-# Switch Console Connection Configuration Cisco Packet Tracer
+# Switch Console Connection Configuration
 <img width="830" height="508" alt="image" src="https://github.com/user-attachments/assets/51266e58-ee27-4fcb-b1a0-269d1d63b457" /> <br>
 
 
